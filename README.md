@@ -2,7 +2,7 @@
 
 Analysts publish stock calls; relationship managers (RMs) see how those calls are doing on their clients' holdings and get alerted the moment a call changes.
 
-**Demo video:** _add link here_
+**Demo video:** https://drive.google.com/file/d/1K5MrIJO96o20yWoVSasMKahUC4HoPXMV/view?usp=sharing
 
 ## Run it
 
