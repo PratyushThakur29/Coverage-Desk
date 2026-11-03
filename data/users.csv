@@ -1,0 +1,16 @@
+email,name,role
+dev.kapoor@example.in,Dev Kapoor,analyst
+shreya.iyer@example.in,Shreya Iyer,analyst
+manish.gupta@example.in,Manish Gupta,analyst
+fatima.shaikh@example.in,Fatima Shaikh,analyst
+karan.malhotra@example.in,Karan Malhotra,analyst
+priya.nair@example.in,Priya Nair,rm
+arjun.mehta@example.in,Arjun Mehta,rm
+kavita.rao@example.in,Kavita Rao,rm
+sameer.khan@example.in,Sameer Khan,rm
+neha.joshi@example.in,Neha Joshi,rm
+rohit.bansal@example.in,Rohit Bansal,rm
+anita.desai@example.in,Anita Desai,rm
+vikram.sethi@example.in,Vikram Sethi,rm
+ritu.agarwal@example.in,Ritu Agarwal,fund_manager
+guest@example.in,Guest User,guest
