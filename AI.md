@@ -11,3 +11,5 @@
 3. **Wrong library API.** It used `numeric(..., { mode: "number" })` in the Drizzle schema, which doesn't exist in the Drizzle version we pinned. `npm run check` caught it, and we replaced it with a small custom column type.
 
 4. **A middleware that never called `next()`.** The first version of the "load the logged-in user" middleware reused a helper that only handles errors, so every request would have hung. I caught it reading the code before running it.
+
+4. **Unexpected OpenRouter Setup.** The AI provided OpenRouter API and Ollama URL options despite requesting only one; nevertheless, I retained OpenRouter setup but chose to run all tasks directly through local Ollama.
