@@ -2,5 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
-body { font-feature-settings: "tnum"; }
+@layer base {
+  body { @apply bg-[#f5f7fb] text-slate-900 antialiased; font-feature-settings: "cv11", "ss01"; }
+}
+@layer components {
+  .card { @apply rounded-2xl border border-slate-200/80 bg-white shadow-card; }
+  .btn { @apply inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition disabled:opacity-50; }
+  .btn-primary { @apply btn bg-brand-600 text-white hover:bg-brand-700; }
+  .btn-ghost { @apply btn text-slate-600 hover:bg-slate-100; }
+  .btn-danger { @apply btn bg-rose-600 text-white hover:bg-rose-700; }
+  .input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none transition focus:border-brand-500 focus:ring-4 focus:ring-brand-100; }
+  .th { @apply px-4 py-2.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500; }
+  .td { @apply px-4 py-2.5; }
+  .pill { @apply inline-flex items-center rounded-md px-2 py-0.5 text-[11px] font-semibold tracking-wide; }
+}
 .num { font-variant-numeric: tabular-nums; }

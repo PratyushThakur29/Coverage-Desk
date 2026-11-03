@@ -8,9 +8,17 @@ export const pct = (x: number | null | undefined) => (x === null || x === undefi
 export const day = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Kolkata" });
 
 export const ratingClass: Record<string, string> = {
-  BUY: "bg-emerald-100 text-emerald-800",
-  HOLD: "bg-amber-100 text-amber-800",
-  SELL: "bg-rose-100 text-rose-800",
+  BUY: "bg-emerald-50 text-emerald-700 ring-1 ring-inset ring-emerald-600/20",
+  HOLD: "bg-amber-50 text-amber-700 ring-1 ring-inset ring-amber-600/20",
+  SELL: "bg-rose-50 text-rose-700 ring-1 ring-inset ring-rose-600/20",
+};
+
+export const statusClass: Record<TargetStatus, string> = {
+  hit: "bg-emerald-50 text-emerald-700",
+  missed: "bg-rose-50 text-rose-700",
+  open: "bg-sky-50 text-sky-700",
+  closed: "bg-slate-100 text-slate-600",
+  no_target: "bg-slate-100 text-slate-500",
 };
 
 export const statusLabel: Record<TargetStatus, string> = {
